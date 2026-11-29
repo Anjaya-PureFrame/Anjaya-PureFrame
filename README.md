@@ -9,7 +9,7 @@
 
 <br>
 
-<h2>🍂 About Me</h2>
+<h2>🍁 About Me</h2>
 
 I'm a solo developer interested in game server development, web scripting, and interactive systems.
 
@@ -81,7 +81,7 @@ Worked as part of a development team focused on server development, maintenance,
 
 ---
 
-<h2>🛠️ Tech Stack & Tools</h2>
+<h2> Tech Stack & Tools</h2>
 
 <div align="center">
 
@@ -99,7 +99,7 @@ Worked as part of a development team focused on server development, maintenance,
 
 ---
 
-<h2>🍁 Interests</h2>
+<h2> Interests</h2>
 
 - Multiplayer game and server development.
 - Interactive storytelling and narrative-driven games.

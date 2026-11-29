@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38271F,50:7C3F22,100:C65D24&height=180&section=header&text=Anjayaa&fontSize=55&fontColor=F0E1C6&fontAlignY=40&animation=fadeIn" />
@@ -8,7 +9,7 @@
 
 <br>
 
-## 🍂 About Me
+<h2>🍂 About Me</h2>
 
 I'm a solo developer interested in game server development, web scripting, and interactive systems.
 
@@ -19,18 +20,18 @@ Languages & Technologies
 Lua | HTML | CSS | JavaScript | Pawn | Python
 ```
 
-<br clear="right"/>
+<br>
 
 ---
 
-## Experience
+<h2>Experience</h2>
 
-### Garudaku Roleplay — Server Developer
+<h3>Garudaku Roleplay — Server Developer</h3>
 
 Worked as part of a development team focused on server development, maintenance, and troubleshooting.
 
 <details>
-<summary><b> Server Development & Scripting</b></summary>
+<summary><b>Server Development & Scripting</b></summary>
 
 - Developed and modified existing gamemode scripts.
 - Implemented simple job systems and server features.
@@ -40,7 +41,7 @@ Worked as part of a development team focused on server development, maintenance,
 </details>
 
 <details>
-<summary><b> Textdraw & UI Design</b></summary>
+<summary><b>Textdraw & UI Design</b></summary>
 
 - Designed player-facing server name Textdraws.
 - Created hunger and thirst status bars for character interfaces.
@@ -49,7 +50,7 @@ Worked as part of a development team focused on server development, maintenance,
 </details>
 
 <details>
-<summary><b> Mapping</b></summary>
+<summary><b>Mapping</b></summary>
 
 - Designed interior and exterior maps for the server.
 - Utilized Texture Studio and a custom gamemode environment for mapping and texture-related work.
@@ -57,7 +58,7 @@ Worked as part of a development team focused on server development, maintenance,
 </details>
 
 <details>
-<summary><b> Discord Bot & Monitoring</b></summary>
+<summary><b>Discord Bot & Monitoring</b></summary>
 
 - Developed a Discord monitoring bot using Node.js.
 - Implemented 24/7 server monitoring functionality.
@@ -67,7 +68,7 @@ Worked as part of a development team focused on server development, maintenance,
 </details>
 
 <details>
-<summary><b> Maintenance, Debugging & Collaboration</b></summary>
+<summary><b>Maintenance, Debugging & Collaboration</b></summary>
 
 - Collaborated with other developers to resolve server issues and deliver routine updates.
 - Conducted debugging, testing, and server maintenance.
@@ -76,36 +77,40 @@ Worked as part of a development team focused on server development, maintenance,
 
 </details>
 
+<br>
+
 ---
 
-##  Tech Stack & Tools
+<h2>🛠️ Tech Stack & Tools</h2>
 
 <div align="center">
 
-### Languages & Development
+<h3>Languages & Development</h3>
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,python,nodejs,mysql,lua,c&theme=dark)](https://skillicons.dev)
 
-### Other Platforms & Tools
+<h3>Other Platforms & Tools</h3>
 
 ![Reddit](https://img.shields.io/badge/Reddit-7C3F22?style=for-the-badge&logo=reddit&logoColor=F0E1C6)
 
 </div>
 
----
-
-##  Interests
-
-- 🍁 Multiplayer game and server development.
-- 🎮 Interactive storytelling and narrative-driven games.
-- 💻 Web development and scripting.
-- 🌿 Exploring creative ways to build interactive systems.
+<br>
 
 ---
+
+<h2>🍁 Interests</h2>
+
+- Multiplayer game and server development.
+- Interactive storytelling and narrative-driven games.
+- Web development and scripting.
+- Exploring creative ways to build interactive systems.
+
+<br>
 
 <div align="center">
 
-### Thanks for visiting my profile! 🍂
+<h3>Thanks for visiting my profile! 🍂</h3>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C65D24,50:7C3F22,100:38271F&height=100&section=footer" width="100%"/>
 

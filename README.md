@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38271F,50:7C3F22,100:C65D24&height=180&section=header&text=Anjayaa&fontSize=55&fontColor=F0E1C6&fontAlignY=40&animation=fadeIn" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=D99A32&center=true&vCenter=true&width=435&lines=Indie+Developer...;SA-MP+Developer;Game+%26+Web+Scripting)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=D99A32&center=true&vCenter=true&width=435&lines=Indie+Developer...;JAVA+KEYMOND;Game+%26+Web+Scripting)](https://git.io/typing-svg)
 
 </div>
 

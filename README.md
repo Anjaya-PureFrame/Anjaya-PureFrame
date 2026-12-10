@@ -26,7 +26,7 @@ Lua | HTML | CSS | JavaScript | Pawn | Python
 
 <h2>Experience</h2>
 
-<h3>Garudaku Roleplay — Server Developer</h3>
+<h3>Negeriku Roleplay — Server Developer</h3>
 
 Worked as part of a development team focused on server development, maintenance, and troubleshooting.
 
